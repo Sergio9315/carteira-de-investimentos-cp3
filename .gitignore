@@ -18,3 +18,4 @@
 # Sistema operacional
 Thumbs.db
 Desktop.ini
+!.env.example
